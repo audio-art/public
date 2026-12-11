@@ -8,8 +8,9 @@ Instaladores de las aplicaciones de **[Audio Art](https://www.audio-art.es)** ·
 |---|---|---|
 | **[WING Remote](#wing-remote)** | Una Behringer WING grande como superficie remota de una WING Rack, por red o por internet | Mac · Windows |
 | **[Net-Monitor-audio-art](#net-monitor-audio-art)** | Monitorización de redes Dante, RAVENNA / AES67 y sistemas inalámbricos | Mac · Windows |
+| **[Wireless-Monitor-audio-art](#wireless-monitor-audio-art)** | Solo el monitor de micrófonos inalámbricos e IEM | Mac · Windows |
 
-Las releases van etiquetadas con el nombre de la app: `wing-remote-vX.Y.Z` y `monitor-vX.Y.Z`.
+Las releases van etiquetadas con el nombre de la app: `wing-remote-vX.Y.Z`, `monitor-vX.Y.Z` y `wireless-monitor-vX.Y.Z`.
 
 ---
 
@@ -48,6 +49,22 @@ Una app que lo incluye todo (Prometheus, Grafana y los monitores), sin Docker ni
 - Escucha en todos los adaptadores de red cableados (USB-Ethernet incluidos) y detecta los equipos sola.
 
 Incluye Grafana (AGPL-3.0) y Prometheus (Apache-2.0), proyectos de Grafana Labs y de la CNCF con sus propias licencias.
+
+---
+
+## Wireless-Monitor-audio-art
+
+La parte Wireless de Net-Monitor-audio-art como app independiente (**Audio Art Wireless Monitor**): receptores e IEM
+Shure, Sennheiser y Wisycom con RF, calidad, audio, batería y alarmas. Encuentra los equipos sola y solo lee de ellos.
+
+| Sistema | Archivo |
+|---|---|
+| Mac con Apple Silicon (M1, M2, M3, M4…) | `Audio-Art-Wireless-Monitor-X.Y.Z-mac-apple-silicon.dmg` |
+| Mac con Intel | `Audio-Art-Wireless-Monitor-X.Y.Z-mac-intel.dmg` |
+| Windows 10 / 11 (64 bits) | `Audio-Art-Wireless-Monitor-X.Y.Z-windows-setup.exe` |
+
+- Dashboard en <http://localhost:3310> · panel de estado en <http://localhost:9398>.
+- Puede instalarse junto a Net-Monitor-audio-art y abrirse a la vez.
 
 ---
 
