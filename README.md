@@ -7,7 +7,7 @@ Instaladores de las aplicaciones de **[Audio Art](https://www.audio-art.es)** ·
 | App | Qué hace | Sistemas |
 |---|---|---|
 | **[WING Remote](#wing-remote)** | Una Behringer WING grande como superficie remota de una WING Rack, por red o por internet | Mac · Windows |
-| **[Audio Art Monitor](#audio-art-monitor)** | Monitorización de redes Dante, RAVENNA / AES67 y sistemas inalámbricos | Mac · Windows |
+| **[Net-Monitor-audio-art](#net-monitor-audio-art)** | Monitorización de redes Dante, RAVENNA / AES67 y sistemas inalámbricos | Mac · Windows |
 
 Las releases van etiquetadas con el nombre de la app: `wing-remote-vX.Y.Z` y `monitor-vX.Y.Z`.
 
@@ -27,7 +27,7 @@ Al abrir, la app pregunta qué es el equipo: **Puesto remoto** (ordenador con la
 
 ---
 
-## Audio Art Monitor
+## Net-Monitor-audio-art
 
 Una app que lo incluye todo (Prometheus, Grafana y los monitores), sin Docker ni Terminal: se abre, monitoriza y al cerrarla se para todo.
 
